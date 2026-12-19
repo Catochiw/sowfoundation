@@ -60,7 +60,7 @@ export const home: Record<Lang, HomeContent> = {
       {
         title: "遊學培訓",
         image: "/images/homepage/4.jpg",
-        href: "/tours/holy-land",
+        href: "/tours/holy-land-2027",
         blurb:
           "策劃和組織聖地遊覽、退修營會、宣教之旅等主題遊學專案。通過實地考察、講師教導、理論實踐等融合為一，在旅遊中學習、實踐，寓教於樂、以多方互動的方式，增強遊覽者對基督信仰、歷史文化的認識，對人們的精神生活也產生積極深遠影響。",
       },
@@ -107,7 +107,7 @@ export const home: Record<Lang, HomeContent> = {
       {
         title: "Study – Abroad Tours",
         image: "/images/homepage/4.jpg",
-        href: "/tours/holy-land",
+        href: "/tours/holy-land-2027",
         blurb:
           "S.O.W. plans and arranges Holy Land tours, spiritual retreats, mission trips and other thematic study-abroad tours. Through field trips and real-time lectures, incorporating theory with practice, participants can learn and have fun with interactive teaching methods to enhance their understanding of Christian faith, its history and culture. There will be a positive and far-reaching impact on their spiritual life as well.",
       },

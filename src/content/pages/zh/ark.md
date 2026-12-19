@@ -1,7 +1,7 @@
 ---
 title: "方舟之旅"
 group: tours
-order: 2
+order: 3
 banner: "/images/20180227/20180227073410_63075.jpg"
 lang: zh
 summary: "追尋諾亞方舟、出埃及路線等舊約場景的考察旅程,從地理切入信仰。"

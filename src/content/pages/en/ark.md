@@ -1,7 +1,7 @@
 ---
 title: "Ark Journey"
 group: tours
-order: 2
+order: 3
 banner: "/images/20180227/20180227073410_63075.jpg"
 lang: en
 summary: "Field journeys retracing Old Testament sites — Noah's Ark, Exodus routes — to deepen biblical understanding."
