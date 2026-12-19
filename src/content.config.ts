@@ -22,6 +22,9 @@ const pages = defineCollection({
     group: z.enum(["home", "about", "programs", "tours", "reports", "donation"]),
     order: z.number().default(0),
     banner: z.string().optional(),
+    /** Background video for the page hero (used instead of banner). */
+    video: z.string().optional(),
+    videoPoster: z.string().optional(),
     summary: z.string().optional(),
     lang: z.enum(["zh", "en"]),
     /** Unlisted page: adds robots noindex. Also add its path to UNLISTED in astro.config.mjs. */

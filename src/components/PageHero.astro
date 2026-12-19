@@ -4,9 +4,43 @@ interface Props {
   title: string;
   subtitle?: string;
   banner?: string;
+  /** Muted, looping background video behind the title (replaces the banner). */
+  video?: string;
+  /** Still frame shown while the video loads, and instead of it for reduced motion. */
+  videoPoster?: string;
 }
-const { eyebrow, title, subtitle, banner } = Astro.props;
+const { eyebrow, title, subtitle, banner, video, videoPoster } = Astro.props;
 ---
+
+{video ? (
+<section class="page-hero page-hero--video">
+  <video
+    class="page-hero__video"
+    src={video}
+    poster={videoPoster}
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="auto"
+    aria-hidden="true"
+  ></video>
+  <div class="page-hero__shade" aria-hidden="true"></div>
+  <div class="container-wide page-hero__video-inner">
+    <div class="page-hero__inner">
+      {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+      <h1 class="page-hero__title">{title}</h1>
+      {subtitle && <p class="page-hero__sub">{subtitle}</p>}
+    </div>
+  </div>
+  <script is:inline>
+    // Respect reduced-motion: stop on the poster frame.
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.querySelectorAll(".page-hero__video").forEach((v) => { v.removeAttribute("autoplay"); v.pause(); });
+    }
+  </script>
+</section>
+) : (
 
 <section class="page-hero">
   <div class="container-wide">
@@ -23,6 +57,7 @@ const { eyebrow, title, subtitle, banner } = Astro.props;
     )}
   </div>
 </section>
+)}
 
 <style>
   .page-hero {
@@ -67,5 +102,40 @@ const { eyebrow, title, subtitle, banner } = Astro.props;
     height: 100%;
     object-fit: cover;
     display: block;
+  }
+
+  /* Background-video variant */
+  .page-hero--video {
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+    min-height: clamp(320px, 52vh, 560px);
+    display: flex;
+    align-items: flex-end;
+    background: #2a1f17;
+  }
+  .page-hero__video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .page-hero__shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.25) 45%, rgba(0, 0, 0, 0.05) 100%);
+  }
+  .page-hero__video-inner {
+    position: relative;
+    width: 100%;
+    padding-block: clamp(2rem, 5vw, 3.5rem);
+  }
+  .page-hero--video .page-hero__inner { margin-bottom: 0; }
+  .page-hero--video .page-hero__title,
+  .page-hero--video .page-hero__sub,
+  .page-hero--video .eyebrow {
+    color: #fff;
+    text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35);
   }
 </style>

@@ -2,7 +2,8 @@
 title: "2027 聖地旅遊團"
 group: tours
 order: 2
-banner: "/images/homepage/4.jpg"
+video: "/SOW_2027_Tour/petra-treasury.mp4"
+videoPoster: "/SOW_2027_Tour/petra-treasury-poster.jpg"
 lang: zh
 summary: "2027年4月10日至21日約旦以色列粵語旅遊團，領隊胡偉國弟兄，團牧葉裕波牧師。"
 ---

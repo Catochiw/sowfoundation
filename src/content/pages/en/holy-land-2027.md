@@ -2,7 +2,8 @@
 title: "2027 Holy Land Tour"
 group: tours
 order: 2
-banner: "/images/homepage/4.jpg"
+video: "/SOW_2027_Tour/petra-treasury.mp4"
+videoPoster: "/SOW_2027_Tour/petra-treasury-poster.jpg"
 lang: en
 summary: "Jordan & Israel tour, April 10–21, 2027 (Cantonese-speaking), led by Brother Gary Wu with Rev. James Ip."
 ---
