@@ -38,7 +38,6 @@ export const nav: NavLink[] = [
     href: "/tours",
     children: [
       { labelKey: "nav.tours.holy_land_2027", href: "/tours/holy-land-2027" },
-      { labelKey: "nav.tours.ark", href: "/tours/ark" },
     ],
   },
   { labelKey: "nav.donate", href: "/donate" },

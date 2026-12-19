@@ -10,9 +10,14 @@ export async function getStaticPaths() {
 }
 const { lang } = Astro.params as { lang: Lang };
 
+// Tour pages that stay reachable by URL but are not listed here.
+const HIDDEN = new Set(["ark", "holy-land"]);
+
 const tours = (
   await getCollection("pages", ({ data }) => data.lang === lang && data.group === "tours")
-).sort((a, b) => a.data.order - b.data.order);
+)
+  .filter((p) => !HIDDEN.has(p.id.split("/").pop() ?? ""))
+  .sort((a, b) => a.data.order - b.data.order);
 ---
 
 <Layout lang={lang} title={t(lang, "nav.tours")} pathWithoutLang="/tours">
