@@ -12,7 +12,11 @@ Our 2027 Jordan & Israel tour runs from April 10 to April 21, 2027. We arrive in
 
 This is a journey of a lifetime: walk where the Lord Jesus walked two thousand years ago. **The tour is conducted in Cantonese**, including the local guides and the evening teaching sessions.
 
-![2027 Holy Land Tour](/SOW_2027_Tour/2027_Holy_Land_Tour_flyer.jpg)
+<div class="photo-row">
+<figure><img src="/SOW_2027_Tour/jerusalem.jpg" alt="Jerusalem" loading="lazy" width="800" height="600" /></figure>
+<figure><img src="/SOW_2027_Tour/galilee.jpg" alt="Sea of Galilee" loading="lazy" width="800" height="600" /></figure>
+<figure><img src="/SOW_2027_Tour/capernaum.jpg" alt="Synagogue ruins at Capernaum" loading="lazy" width="800" height="600" /></figure>
+</div>
 
 ## Tour details
 

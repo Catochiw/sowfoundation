@@ -12,7 +12,11 @@ summary: "2027年4月10日至21日約旦以色列粵語旅遊團，領隊胡偉�
 
 這是一個令人畢生難忘的旅程，讓您親歷其境，去到主耶穌二千年前走過的地方。全程我們都是用粵語講解，包括晚上我們進深講解的聚會。
 
-![2027 聖地旅遊團](/SOW_2027_Tour/2027_Holy_Land_Tour_flyer.jpg)
+<div class="photo-row">
+<figure><img src="/SOW_2027_Tour/jerusalem.jpg" alt="耶路撒冷" loading="lazy" width="800" height="600" /></figure>
+<figure><img src="/SOW_2027_Tour/galilee.jpg" alt="加利利海" loading="lazy" width="800" height="600" /></figure>
+<figure><img src="/SOW_2027_Tour/capernaum.jpg" alt="迦百農會堂遺跡" loading="lazy" width="800" height="600" /></figure>
+</div>
 
 ## 行程詳情
 

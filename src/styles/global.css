@@ -582,3 +582,41 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Row of small photos inside page prose (e.g. tour highlights). */
+.prose-content .photo-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(0.5rem, 1.5vw, 1rem);
+  margin: 2.25rem 0;
+}
+.prose-content .photo-row figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid var(--color-rule);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06), 0 8px 24px -12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.prose-content .photo-row img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  margin: 0;
+  transition: transform 0.6s ease;
+}
+@media (hover: hover) {
+  .prose-content .photo-row figure:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08), 0 14px 32px -12px rgba(0, 0, 0, 0.35);
+  }
+  .prose-content .photo-row figure:hover img { transform: scale(1.05); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .prose-content .photo-row figure,
+  .prose-content .photo-row img { transition: none; }
+}
+@media (max-width: 540px) {
+  .prose-content .photo-row figure { border-radius: 6px; }
+}
