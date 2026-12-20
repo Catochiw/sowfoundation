@@ -29,7 +29,8 @@ const {
 } = Astro.props;
 
 const siteName = t(lang, "site.name");
-const fullTitle = title ? `${title} — ${siteName}` : `${siteName} · ${t(lang, "site.tagline")}`;
+// Line-break markers ("\n") are for the page heading only.
+const fullTitle = title ? `${title.replace(/\n/g, "")} — ${siteName}` : `${siteName} · ${t(lang, "site.tagline")}`;
 const desc = description ?? t(lang, "site.description");
 
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();

@@ -1,5 +1,5 @@
 ---
-title: "2027 聖地旅遊團"
+title: "2027 4月約旦以色列\n粵語聖地旅遊團"
 group: tours
 order: 2
 video: "/SOW_2027_Tour/petra-treasury.mp4"
@@ -75,6 +75,6 @@ summary: "2027年4月10日至21日約旦以色列粵語旅遊團，領隊胡偉�
 
 額滿即止，請即報名。
 
-[立即報名](https://docs.google.com/forms/d/e/1FAIpQLScK29FGBdN_V59b4BN9CHV5XqPkreeC6PfpZqlrSwp1CyVjxg/viewform)
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScK29FGBdN_V59b4BN9CHV5XqPkreeC6PfpZqlrSwp1CyVjxg/viewform" target="_blank" rel="noopener">立即報名</a>
 
 <a href="/SOW_2027_Tour/2027_Holy_Land_Tour_brochure.pdf" target="_blank" rel="noopener">下載行程及報名表（PDF）</a>

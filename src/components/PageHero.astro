@@ -10,6 +10,8 @@ interface Props {
   videoPoster?: string;
 }
 const { eyebrow, title, subtitle, banner, video, videoPoster } = Astro.props;
+// A "\n" in the title marks where the heading should break onto a new line.
+const titleLines = title.split("\n");
 ---
 
 {video ? (
@@ -29,7 +31,7 @@ const { eyebrow, title, subtitle, banner, video, videoPoster } = Astro.props;
   <div class="container-wide page-hero__video-inner">
     <div class="page-hero__inner">
       {eyebrow && <p class="eyebrow">{eyebrow}</p>}
-      <h1 class="page-hero__title">{title}</h1>
+      <h1 class="page-hero__title">{titleLines.map((line, i) => <>{i > 0 && <br />}{line}</>)}</h1>
       {subtitle && <p class="page-hero__sub">{subtitle}</p>}
     </div>
   </div>
@@ -46,7 +48,7 @@ const { eyebrow, title, subtitle, banner, video, videoPoster } = Astro.props;
   <div class="container-wide">
     <div class="page-hero__inner">
       {eyebrow && <p class="eyebrow">{eyebrow}</p>}
-      <h1 class="page-hero__title">{title}</h1>
+      <h1 class="page-hero__title">{titleLines.map((line, i) => <>{i > 0 && <br />}{line}</>)}</h1>
       {subtitle && <p class="page-hero__sub">{subtitle}</p>}
     </div>
 

@@ -76,6 +76,6 @@ Boat ride on the Sea of Galilee with St. Peter's fish, the Jordan River, Nazaret
 
 Space is limited. Register now.
 
-[Register now](https://docs.google.com/forms/d/e/1FAIpQLScK29FGBdN_V59b4BN9CHV5XqPkreeC6PfpZqlrSwp1CyVjxg/viewform)
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScK29FGBdN_V59b4BN9CHV5XqPkreeC6PfpZqlrSwp1CyVjxg/viewform" target="_blank" rel="noopener">Register now</a>
 
 <a href="/SOW_2027_Tour/2027_Holy_Land_Tour_brochure.pdf" target="_blank" rel="noopener">Download itinerary and registration form (PDF, Chinese)</a>
