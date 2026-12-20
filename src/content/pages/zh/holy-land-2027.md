@@ -75,6 +75,9 @@ summary: "2027年4月10日至21日約旦以色列粵語旅遊團，領隊胡偉�
 
 額滿即止，請即報名。
 
+<div class="register-row">
 <a href="https://docs.google.com/forms/d/e/1FAIpQLScK29FGBdN_V59b4BN9CHV5XqPkreeC6PfpZqlrSwp1CyVjxg/viewform" target="_blank" rel="noopener">立即報名</a>
+<figure class="register-row__qr"><img src="/SOW_2027_Tour/registration-qr.png" alt="報名表格二維碼" width="140" height="140" /><figcaption>手機掃描報名</figcaption></figure>
+</div>
 
 <a href="/SOW_2027_Tour/2027_Holy_Land_Tour_brochure.pdf" target="_blank" rel="noopener">下載行程及報名表（PDF）</a>
