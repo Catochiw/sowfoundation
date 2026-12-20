@@ -7,7 +7,8 @@ import { allLocales, type Lang, t } from "@i18n/ui";
 export async function getStaticPaths() {
   const paths: { params: { lang: Lang; slug: string } }[] = [];
   for (const lang of allLocales) {
-    const pages = await getCollection("pages", ({ data }) => data.lang === lang && data.group === "tours");
+    // Pages with redirectTo are served by a redirect in astro.config.mjs, not built here.
+    const pages = await getCollection("pages", ({ data }) => data.lang === lang && data.group === "tours" && !data.redirectTo);
     for (const page of pages) {
       const slug = page.id.split("/").pop() ?? "";
       paths.push({ params: { lang, slug } });

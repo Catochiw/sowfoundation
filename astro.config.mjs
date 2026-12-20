@@ -28,6 +28,13 @@ export default defineConfig({
   // public, unauthenticated endpoint (no session/cookies to forge), so CSRF
   // checking buys no real protection here; spam is handled by the honeypot
   // (and optional Turnstile). See ContactForm.astro / src/pages/api/contact.ts.
+  // English URLs that send visitors to the Chinese page (linked from the EN
+  // menu, footer, homepage tile and language switcher). Each matches a page
+  // with `redirectTo` in its frontmatter. 302 so the English page can go live
+  // later by removing both.
+  redirects: {
+    "/en/tours/holy-land-2027": { status: 302, destination: "/zh/tours/holy-land-2027" },
+  },
   security: {
     checkOrigin: false,
   },

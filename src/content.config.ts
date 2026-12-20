@@ -27,6 +27,13 @@ const pages = defineCollection({
     videoPoster: z.string().optional(),
     summary: z.string().optional(),
     lang: z.enum(["zh", "en"]),
+    /**
+     * Send visitors elsewhere instead of rendering this page (e.g. an English
+     * page whose content lives on the Chinese page). The page is not built;
+     * index lists link straight to this target. Also add the page's URL to
+     * `redirects` in astro.config.mjs so direct links redirect too.
+     */
+    redirectTo: z.string().optional(),
     /** Unlisted page: adds robots noindex. Also add its path to UNLISTED in astro.config.mjs. */
     noindex: z.boolean().default(false),
     /** "rows" lays the page out as alternating media/text rows (see rehype-testimony-rows). */
